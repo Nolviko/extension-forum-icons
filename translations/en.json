@@ -1,0 +1,11 @@
+{
+  "nolviko.forum_icons.title": "Forum icons",
+  "nolviko.forum_icons.reauth": "Confirm your password first; changing icons needs a confirmation from the last 15 minutes.",
+  "nolviko.forum_icons.saved": "Saved. Guests may see the old icon for up to a minute.",
+  "nolviko.forum_icons.error_failed": "The icon could not be saved. Try again.",
+  "nolviko.forum_icons.error_image": "Upload a PNG, JPEG, GIF or WebP image of at most 250x250 pixels and 256 KB.",
+  "nolviko.forum_icons.help": "A square image of 200x200 or 250x250 pixels looks best. It replaces the letter tile on the board index.",
+  "nolviko.forum_icons.image": "Image",
+  "nolviko.forum_icons.upload": "Upload",
+  "nolviko.forum_icons.remove": "Remove"
+}

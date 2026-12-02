@@ -1,0 +1,11 @@
+{
+  "nolviko.forum_icons.title": "Forum simgeleri",
+  "nolviko.forum_icons.reauth": "Önce parolanızı doğrulayın; simge değiştirmek son 15 dakika içinde doğrulama ister.",
+  "nolviko.forum_icons.saved": "Kaydedildi. Misafirler eski simgeyi bir dakikaya kadar görebilir.",
+  "nolviko.forum_icons.error_failed": "Simge kaydedilemedi. Tekrar deneyin.",
+  "nolviko.forum_icons.error_image": "En çok 250x250 piksel ve 256 KB boyutunda PNG, JPEG, GIF veya WebP görsel yükleyin.",
+  "nolviko.forum_icons.help": "200x200 veya 250x250 piksel kare görsel en iyi görünür. Ana sayfadaki harf kutusunun yerine geçer.",
+  "nolviko.forum_icons.image": "Görsel",
+  "nolviko.forum_icons.upload": "Yükle",
+  "nolviko.forum_icons.remove": "Kaldır"
+}
